@@ -7,10 +7,6 @@
 <p align="center"><b>IIIT Lucknow</b> · B.Tech in Computer Science &amp; AI</p>
 
 <p align="center">
-  <img width="396" src="assets/dusk.svg" alt="At a UNIX workstation overlooking Lucknow at dusk, with a glass of chai and a sleeping cat on the windowsill.">
-</p>
-
-<p align="center">
   <a href="https://in.linkedin.com/in/svishnoi">LinkedIn</a> &nbsp; / &nbsp;
   <a href="https://codeforces.com/profile/surendra_05">Codeforces</a> &nbsp; / &nbsp;
   <a href="https://leetcode.com/u/straww_hat">LeetCode</a> &nbsp; / &nbsp;
