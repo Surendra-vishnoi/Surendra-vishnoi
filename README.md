@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I’m Surendra Vishnoi <img src="assets/wave.svg" width="38" align="absmiddle" alt="👋"></h1>
 
 <p align="center">
-  <img src="assets/typing.svg" width="324" alt="Backend systems, AI infrastructure, AI agents and open source">
+  <img src="assets/desk.svg" width="388" alt="Backend systems, AI infrastructure, AI agents and open source">
 </p>
 
 <p align="center"><b>IIIT Lucknow</b> · B.Tech in Computer Science &amp; AI</p>

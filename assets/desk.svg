@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="92" viewBox="0 0 324 92">
+  <title>Backend systems, AI infrastructure, AI agents and open source</title>
+  <style>
+    text { font: bold 17px 'Courier New', monospace; fill:#fff1ce }
+    .line { visibility:hidden; animation:show 16s step-end infinite; animation-delay:var(--delay) }
+    .cover { animation:type 4s steps(var(--letters)) infinite }
+    .cursor { animation:blink .9s step-end infinite }
+    @keyframes show { 0% {visibility:visible} 25%,100% {visibility:hidden} }
+    @keyframes type {
+      0% {transform:translateX(0)}
+      34%,83% {transform:translateX(var(--width))}
+      98%,100% {transform:translateX(0)}
+    }
+    @keyframes blink { 50% {opacity:0} }
+    @media (prefers-reduced-motion:reduce) {
+      .line,.cover,.cursor {animation:none}
+      .first {visibility:visible}
+      .cover {transform:translateX(var(--width))}
+    }
+  </style>
+
+  <style>
+    .steam {animation:rise 3.2s steps(7) infinite}
+    .nap {animation:rise 4s steps(7) infinite}
+    .blink {animation:blink 2s steps(1) infinite}
+    @keyframes rise {0%{opacity:0;transform:translateY(3px)}30%,65%{opacity:1}100%{opacity:0;transform:translateY(-6px)}}
+    @media(prefers-reduced-motion:reduce){.steam,.nap,.blink{animation:none}}
+  </style>
+  <g shape-rendering="crispEdges">
+  <!-- A miniature UNIX workstation -->
+  <g transform="translate(30 4) scale(2)">
+    <path fill="#493b2b" d="M1 1H23V2H24V19H23V20H20V21H25V25H-1V21H3V20H1V19H0V2H1Z"/>
+    <path fill="#b3a27e" d="M1 2H23V19H1Z M4 19H19V22H4Z M0 22H24V24H0Z"/>
+    <path fill="#f2ddb0" d="M1 2H21V18H1Z M0 22H21V23H0Z"/>
+    <path fill="#fff1cb" d="M1 2H22V3H1Z"/>
+    <path fill="#827552" d="M3 4H19V15H3Z M12 16H19V17H12Z M20 21H23V22H20Z"/>
+    <path fill="#29352a" d="M4 5H18V14H4Z"/>
+    <path fill="#d6d891" d="M6 7h1v1H6zM7 8h1v1H7zM6 9h1v1H6zM9 9h4v1H9zM6 11h8v1H6z"/>
+    <path class="blink" fill="#ffb04a" d="M15 11h1v1h-1z"/>
+    <path fill="#c7783c" d="M3 16h2v1H3z"/>
+  </g>
+  <!-- Succulent -->
+  <g transform="translate(0 22) scale(2)">
+    <path fill="#525732" d="M6 10V7H3V6H2V4H1V2H4V3H6V0H9V5H10V3H13V6H12V8H9V11Z"/>
+    <path fill="#919f54" d="M2 3H4V4H6V6H4V5H2Z M7 1H8V7H7Z M10 5H12V6H10V8H9V6H10Z"/>
+    <path fill="#543b2c" d="M2 9H12V12H11V16H3V12H2Z"/>
+    <path fill="#cc7946" d="M3 10H11V11H3Z M4 12H10V15H4Z"/>
+    <path fill="#edb06e" d="M4 12H6V15H4Z"/>
+  </g>
+  <!-- Chai -->
+  <g transform="translate(87 36) scale(2)">
+    <path fill="#59432e" d="M0 1H8V2H11V7H8V9H0Z"/>
+    <path fill="#e7bb79" d="M1 2H7V8H1Z M8 3H10V6H8Z"/>
+    <path fill="#a66032" d="M1 2H7V3H1Z M5 4H7V8H5Z"/>
+    <path fill="#fff2cc" d="M2 4H3V7H2Z"/>
+    <path class="steam" fill="#b59b72" d="M2 -1v-2H1v-2h1v2h1v2zM5 -2v-2h1v-2h1v2H6v2z"/>
+  </g>
+  </g>
+  <g transform="translate(0 54)">
+  <rect width="324" height="38" rx="8" fill="#292e23"/>
+  <text x="14" y="25" style="fill:#bcc993">~</text>
+  <text x="26" y="25" style="fill:#edaf56">$</text>
+  <defs>
+    <g id="mask">
+      <rect width="265" height="26" y="6" fill="#292e23"/>
+      <rect class="cursor" y="10" width="9" height="18" fill="#efb660"/>
+    </g>
+  </defs>
+  <g transform="translate(48 0)">
+    <g class="line first" style="--delay:0s;--letters:15;--width:153px">
+      <text y="25" textLength="153" lengthAdjust="spacingAndGlyphs">Backend systems</text>
+      <g class="cover"><use href="#mask"/></g>
+    </g>
+    <g class="line" style="--delay:4s;--letters:17;--width:173px">
+      <text y="25" textLength="173" lengthAdjust="spacingAndGlyphs">AI infrastructure</text>
+      <g class="cover"><use href="#mask"/></g>
+    </g>
+    <g class="line" style="--delay:8s;--letters:9;--width:92px">
+      <text y="25" textLength="92" lengthAdjust="spacingAndGlyphs">AI agents</text>
+      <g class="cover"><use href="#mask"/></g>
+    </g>
+    <g class="line" style="--delay:12s;--letters:11;--width:112px">
+      <text y="25" textLength="112" lengthAdjust="spacingAndGlyphs">Open source</text>
+      <g class="cover"><use href="#mask"/></g>
+    </g>
+  </g>
+  </g>
+  <!-- Sleeping tabby, paws and tail hanging over the prompt -->
+  <g transform="translate(237 16) scale(2)" shape-rendering="crispEdges">
+    <path fill="#593926" d="M2 18V14H3V4H5V5H7V7H13V6H15V4H17V8H19V6H22V5H30V6H33V7H35V9H37V11H38V15H39V19H36V20H5V18Z"/>
+    <path fill="#e29449" d="M4 14V6H5V7H7V8H14V7H16V10H19V8H21V7H23V6H29V7H32V8H34V10H36V12H37V17H35V19H5V17H3V14Z"/>
+    <path fill="#ffc676" d="M4 10H6V9H15V10H16V15H4Z M20 9H22V8H26V7H29V8H32V9H34V10H20Z"/>
+    <path fill="#ab562c" d="M8 8h2v3H8zM12 8h1v2h-1zM23 6h2v5h-2zM28 6h2v4h-2zM32 8h2v4h-2zM17 12h2v3h-2z"/>
+    <path fill="#ffe4ac" d="M4 14H9V13H11V14H16V17H14V18H6V17H4Z M19 16H31V19H19Z"/>
+    <path fill="#432f24" d="M5 12h1v1h2v-1h1v2H5z M11 12h1v1h2v-1h1v2h-4z M9 15h2v1H9z"/>
+    <path fill="#593926" d="M5 18h6v3H5z M13 18h6v3h-6z M34 14h5v3h1v6h-1v2h-2v1h-5v-4h3v-5h-1z"/>
+    <path fill="#ffdfa0" d="M6 18h4v2H6z M14 18h4v2h-4z M33 23h3v2h-3z"/>
+    <path fill="#eb9b50" d="M35 14h3v3h1v6h-1v1h-2v-8h-1z"/>
+    <path fill="#b25f2c" d="M36 18h3v2h-3zM36 22h3v1h-3z"/>
+    <path class="nap" fill="#999b64" d="M-4 6h4v1h-1v1h-1v1h2v1h-4V9h1V8h1V7h-2z M-11 0h5v2h-1v1h-1v1h2v1h-5V4h1V3h1V2h1V1h-3z"/>
+  </g>
+</svg>
