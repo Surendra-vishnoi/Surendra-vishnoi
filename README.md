@@ -6,7 +6,9 @@
 
 <p align="center"><b>IIIT Lucknow</b> · B.Tech in Computer Science &amp; AI</p>
 
-<img width="100%" src="assets/dusk.svg" alt="At a UNIX workstation overlooking Lucknow at dusk, with a glass of chai and a sleeping cat on the windowsill.">
+<p align="center">
+  <img width="396" src="assets/dusk.svg" alt="At a UNIX workstation overlooking Lucknow at dusk, with a glass of chai and a sleeping cat on the windowsill.">
+</p>
 
 <p align="center">
   <a href="https://in.linkedin.com/in/svishnoi">LinkedIn</a> &nbsp; / &nbsp;
@@ -18,9 +20,9 @@
 <h3><img src="assets/folder.svg" width="22" align="absmiddle" alt=""> &nbsp;Projects</h3>
 
 <p>
-<a href="https://github.com/Surendra-vishnoi/go-distributed-order-system"><img src="assets/go-distributed-order-system.svg" width="100%" alt="Distributed Order System — Go backend with Kafka retries and event deduplication"></a><br>
-<a href="https://github.com/Surendra-vishnoi/Eduverse"><img src="assets/Eduverse.svg" width="100%" alt="Eduverse — AI tutor for asking questions about your course notes"></a><br>
-<a href="https://github.com/Surendra-vishnoi/driver_pulse"><img src="assets/driver_pulse.svg" width="100%" alt="Driver Pulse — Trip earnings and end-of-shift forecasts for drivers"></a>
+<img src="assets/go-distributed-order-system-icon.svg" width="24" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/Surendra-vishnoi/go-distributed-order-system">Distributed Order System</a> · Go backend with Kafka retries<br>
+<img src="assets/Eduverse-icon.svg" width="24" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/Surendra-vishnoi/Eduverse">Eduverse</a> · AI tutor for your course notes<br>
+<img src="assets/driver_pulse-icon.svg" width="24" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/Surendra-vishnoi/driver_pulse">Driver Pulse</a> · Trip earnings and shift forecasts
 </p>
 
 <h3><img src="assets/stack.svg" width="22" align="absmiddle" alt=""> &nbsp;Tech stack</h3>
