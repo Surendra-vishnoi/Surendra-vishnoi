@@ -1,36 +1,32 @@
-# Surendra Vishnoi
+<h1 align="center">Hey, I’m Surendra Vishnoi 👋</h1>
+
+<p align="center">
+  B.Tech in Computer Science and AI at <b>IIIT Lucknow</b> · Class of 2028<br>
+  Backend systems · AI infrastructure · AI agents · Open source
+</p>
 
 <img width="100%" src="assets/dusk.svg" alt="At a UNIX workstation overlooking Lucknow at dusk, with a glass of chai and a sleeping cat on the windowsill.">
 
-**IIIT Lucknow** · B.Tech in Computer Science and AI · Class of 2028
+<p align="center">
+  <a href="https://in.linkedin.com/in/svishnoi">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://codeforces.com/profile/surendra_05">Codeforces</a> &nbsp; / &nbsp;
+  <a href="https://leetcode.com/u/straww_hat">LeetCode</a> &nbsp; / &nbsp;
+  <a href="mailto:surenvishnoi05@gmail.com">Email</a>
+</p>
 
-I like following a request through a backend, from the first HTTP byte to the context an AI agent gets on its next turn. I’m interested in software engineering, AI infrastructure and open source.
+<h3><img src="assets/folder.svg" width="22" align="absmiddle" alt=""> &nbsp;Projects</h3>
 
-[LinkedIn](https://in.linkedin.com/in/svishnoi) · [Codeforces](https://codeforces.com/profile/surendra_05) · [LeetCode](https://leetcode.com/u/straww_hat) · [Email](mailto:surenvishnoi05@gmail.com)
+- **[Distributed Order System](https://github.com/Surendra-vishnoi/go-distributed-order-system)** — Go backend that retries failed Kafka deliveries and filters out duplicate events.
+- **[Eduverse](https://github.com/Surendra-vishnoi/Eduverse)** — AI tutor that answers follow-up questions using your course notes.
+- **[Driver Pulse](https://github.com/Surendra-vishnoi/driver_pulse)** — Tracks trip earnings and forecasts end-of-shift pay against a daily target.
 
-### `$ ls ~/projects`
+<h3><img src="assets/stack.svg" width="22" align="absmiddle" alt=""> &nbsp;Tech stack</h3>
 
-**[Distributed Order System](https://github.com/Surendra-vishnoi/go-distributed-order-system)** · Go / PostgreSQL / Redis / Kafka<br>
-What happens if Kafka is down when an order arrives? This backend saves the order and its event in one database transaction. A worker retries delivery, and the consumer filters out duplicates.
+<p align="center">
+  <img src="assets/icons/go.svg" width="36" height="36" title="Go" alt="Go">&nbsp; &nbsp;<img src="assets/icons/python.svg" width="36" height="36" title="Python" alt="Python">&nbsp; &nbsp;<img src="assets/icons/cplusplus.svg" width="36" height="36" title="C++" alt="C++">&nbsp; &nbsp;<img src="assets/icons/javascript.svg" width="36" height="36" title="JavaScript" alt="JavaScript">&nbsp; &nbsp;<img src="assets/icons/typescript.svg" width="36" height="36" title="TypeScript" alt="TypeScript">&nbsp; &nbsp;<img src="assets/icons/fastapi.svg" width="36" height="36" title="FastAPI" alt="FastAPI">&nbsp; &nbsp;<img src="assets/icons/nodejs.svg" width="36" height="36" title="Node.js" alt="Node.js">&nbsp; &nbsp;<img src="assets/icons/react.svg" width="36" height="36" title="React" alt="React">&nbsp; &nbsp;<img src="assets/icons/postgresql.svg" width="36" height="36" title="PostgreSQL" alt="PostgreSQL">&nbsp; &nbsp;<img src="assets/icons/redis.svg" width="36" height="36" title="Redis" alt="Redis">&nbsp; &nbsp;<img src="assets/icons/docker.svg" width="36" height="36" title="Docker" alt="Docker">&nbsp; &nbsp;<img src="assets/icons/git.svg" width="36" height="36" title="Git" alt="Git">
+</p>
 
-**[Eduverse](https://github.com/Surendra-vishnoi/Eduverse)** · Python / FastAPI / LangGraph<br>
-A tutoring backend that retrieves relevant passages from uploaded course material and remembers earlier questions across turns.
-
-**[Driver Pulse](https://github.com/Surendra-vishnoi/driver_pulse)** · React / Node.js / Python<br>
-After each trip, drivers can see how much they’ve earned, where they’re likely to finish the shift and whether they’re on pace for their target.
-
-### `$ cat ~/.stack`
-
-```text
-languages   Go   C++   Python   JavaScript   TypeScript
-backend     FastAPI   Node.js   PostgreSQL   MongoDB   Redis   Kafka
-agents      LangGraph   LangChain
-frontend    React
-```
-
-### `$ tail -3 ~/public.log`
-
-Recent pushes to my public repositories
+<h3><img src="assets/terminal.svg" width="22" align="absmiddle" alt=""> &nbsp;Recent pushes</h3>
 
 <!-- activity:start -->
 - `2026-11-05` [go-distributed-order-system](https://github.com/Surendra-vishnoi/go-distributed-order-system/commits)
