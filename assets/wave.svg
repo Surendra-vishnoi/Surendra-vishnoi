@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<style>
+@keyframes wave {0%,48%,100%{transform:rotate(-14deg)}8%,24%,40%{transform:rotate(13deg)}16%,32%{transform:rotate(-23deg)}}
+g{transform-origin:34px 53px;animation:wave 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){g{animation:none}}
+</style>
+<g fill="#ffc15b" stroke="#ae622e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M20 46L9 31Q7 25 13 26L21 33 15 15Q15 9 21 12L28 29 25 9Q27 3 32 9L35 27 37 11Q41 6 44 12L43 31 48 21Q53 17 55 23L50 42Q46 56 33 55Q25 54 20 46Z"/>
+<path d="M21 33Q33 35 33 45" fill="none"/>
+</g>
+<path d="M5 18Q6 10 12 7M53 45L57 39M55 52Q61 47 62 42" stroke="#d6983f" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

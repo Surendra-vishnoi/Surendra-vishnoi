@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I’m Surendra Vishnoi 👋</h1>
+<h1 align="center">Hey, I’m Surendra Vishnoi <img src="assets/wave.svg" width="38" align="absmiddle" alt="👋"></h1>
 
 <p align="center">
   <b>IIIT Lucknow</b> · B.Tech in Computer Science &amp; AI<br>
@@ -28,7 +28,11 @@
   <img src="assets/icons/go.svg" width="32" height="32" title="Go" alt="Go"> &nbsp; <img src="assets/icons/python.svg" width="32" height="32" title="Python" alt="Python"> &nbsp; <img src="assets/icons/cplusplus.svg" width="32" height="32" title="C++" alt="C++"> &nbsp; <img src="assets/icons/javascript.svg" width="32" height="32" title="JavaScript" alt="JavaScript"> &nbsp; <img src="assets/icons/typescript.svg" width="32" height="32" title="TypeScript" alt="TypeScript"> &nbsp; <img src="assets/icons/fastapi.svg" width="32" height="32" title="FastAPI" alt="FastAPI"> &nbsp; <img src="assets/icons/nodejs.svg" width="32" height="32" title="Node.js" alt="Node.js"> &nbsp; <img src="assets/icons/react.svg" width="32" height="32" title="React" alt="React"> &nbsp; <img src="assets/icons/postgresql.svg" width="32" height="32" title="PostgreSQL" alt="PostgreSQL"> &nbsp; <img src="assets/icons/redis.svg" width="32" height="32" title="Redis" alt="Redis"> &nbsp; <img src="assets/icons/docker.svg" width="32" height="32" title="Docker" alt="Docker"> &nbsp; <img src="assets/icons/git.svg" width="32" height="32" title="Git" alt="Git">
 </p>
 
-<h3><img src="assets/terminal.svg" width="22" align="absmiddle" alt=""> &nbsp;Recent pushes</h3>
+<h3><img src="assets/terminal.svg" width="22" align="absmiddle" alt=""> &nbsp;GitHub activity</h3>
+
+<a href="https://github.com/Surendra-vishnoi?tab=overview"><img width="100%" src="assets/calendar.svg" alt="An amber snake tracing the past year of GitHub contributions"></a>
+
+**Recent pushes**
 
 <!-- activity:start -->
 - `2026-11-05` [go-distributed-order-system](https://github.com/Surendra-vishnoi/go-distributed-order-system/commits)
