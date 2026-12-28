@@ -1,30 +1,39 @@
-![MasterHead](https://raw.githubusercontent.com/amaan14999/amaan14999/refs/heads/main/greetings.gif)
+# Surendra Vishnoi
 
-<h1 align="center">Hi 👋, I'm Surendra Vishnoi</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/216644497-1951db19-8f3d-4e44-ac08-8e9d7e0d94a7.gif">
+<img width="100%" src="assets/dusk.svg" alt="At a UNIX workstation overlooking Lucknow at dusk, with a glass of chai and a sleeping cat on the windowsill.">
 
+**IIIT Lucknow** · B.Tech in Computer Science and AI · Class of 2028
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=surendra-vishnoi&label=Profile%20views&color=0e75b6&style=flat" alt="surendra-vishnoi" /> </p>
+I like following a request through a backend, from the first HTTP byte to the context an AI agent gets on its next turn. I’m interested in software engineering, AI infrastructure and open source.
 
-- 🌱 I’m currently learning **C++,HTMl, CSS ,JS**
+[LinkedIn](https://in.linkedin.com/in/svishnoi) · [Codeforces](https://codeforces.com/profile/surendra_05) · [LeetCode](https://leetcode.com/u/straww_hat) · [Email](mailto:surenvishnoi05@gmail.com)
 
-- 💬 Ask me about **C++,HTML ,CSS**
+### `$ ls ~/projects`
 
-- 📫 How to reach me **surenvishnoi05@gmail.com**
-- ⚡ Fun fact: **Currently writing bugs that look like features.**
+**[Distributed Order System](https://github.com/Surendra-vishnoi/go-distributed-order-system)** · Go / PostgreSQL / Redis / Kafka<br>
+What happens if Kafka is down when an order arrives? This backend saves the order and its event in one database transaction. A worker retries delivery, and the consumer filters out duplicates.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.codechef.com/users/sane_sheen_17" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="sane_sheen_17" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/surendra_05" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="surendra_05" height="30" width="40" /></a>
-</p>
+**[Eduverse](https://github.com/Surendra-vishnoi/Eduverse)** · Python / FastAPI / LangGraph<br>
+A tutoring backend that retrieves relevant passages from uploaded course material and remembers earlier questions across turns.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+**[Driver Pulse](https://github.com/Surendra-vishnoi/driver_pulse)** · React / Node.js / Python<br>
+After each trip, drivers can see how much they’ve earned, where they’re likely to finish the shift and whether they’re on pace for their target.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=surendra-vishnoi&show_icons=true&locale=en&layout=compact" alt="surendra-vishnoi" /></p>
+### `$ cat ~/.stack`
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=surendra-vishnoi&show_icons=true&locale=en" alt="surendra-vishnoi" /></p>
+```text
+languages   Go   C++   Python   JavaScript   TypeScript
+backend     FastAPI   Node.js   PostgreSQL   MongoDB   Redis   Kafka
+agents      LangGraph   LangChain
+frontend    React
+```
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=surendra-vishnoi&" alt="surendra-vishnoi" /></p>
+### `$ tail -3 ~/public.log`
+
+Recent pushes to my public repositories
+
+<!-- activity:start -->
+- `2026-11-05` [go-distributed-order-system](https://github.com/Surendra-vishnoi/go-distributed-order-system/commits)
+- `2026-10-31` [cpp-http-server](https://github.com/Surendra-vishnoi/cpp-http-server/commits)
+- `2026-06-04` [rankup](https://github.com/Surendra-vishnoi/rankup/commits)
+<!-- activity:end -->
