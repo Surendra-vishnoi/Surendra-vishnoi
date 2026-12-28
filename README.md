@@ -1,9 +1,10 @@
 <h1 align="center">Hey, I’m Surendra Vishnoi <img src="assets/wave.svg" width="38" align="absmiddle" alt="👋"></h1>
 
 <p align="center">
-  <b>IIIT Lucknow</b> · B.Tech in Computer Science &amp; AI<br>
-  Backend systems · AI agents · Open source
+  <img src="assets/typing.svg" width="324" alt="Backend systems, AI infrastructure, AI agents and open source">
 </p>
+
+<p align="center"><b>IIIT Lucknow</b> · B.Tech in Computer Science &amp; AI</p>
 
 <img width="100%" src="assets/dusk.svg" alt="At a UNIX workstation overlooking Lucknow at dusk, with a glass of chai and a sleeping cat on the windowsill.">
 

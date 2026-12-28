@@ -1,0 +1,48 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="324" height="38" viewBox="0 0 324 38">
+  <title>Backend systems, AI infrastructure, AI agents and open source</title>
+  <style>
+    text { font: bold 17px 'Courier New', monospace; fill:#fff1ce }
+    .line { visibility:hidden; animation:show 16s step-end infinite; animation-delay:var(--delay) }
+    .cover { animation:type 4s steps(var(--letters)) infinite }
+    .cursor { animation:blink .9s step-end infinite }
+    @keyframes show { 0% {visibility:visible} 25%,100% {visibility:hidden} }
+    @keyframes type {
+      0% {transform:translateX(0)}
+      34%,83% {transform:translateX(var(--width))}
+      98%,100% {transform:translateX(0)}
+    }
+    @keyframes blink { 50% {opacity:0} }
+    @media (prefers-reduced-motion:reduce) {
+      .line,.cover,.cursor {animation:none}
+      .first {visibility:visible}
+      .cover {transform:translateX(var(--width))}
+    }
+  </style>
+  <rect width="324" height="38" rx="8" fill="#292e23"/>
+  <text x="14" y="25" style="fill:#bcc993">~</text>
+  <text x="26" y="25" style="fill:#edaf56">$</text>
+  <defs>
+    <g id="mask">
+      <rect width="265" height="26" y="6" fill="#292e23"/>
+      <rect class="cursor" y="10" width="9" height="18" fill="#efb660"/>
+    </g>
+  </defs>
+  <g transform="translate(48 0)">
+    <g class="line first" style="--delay:0s;--letters:15;--width:153px">
+      <text y="25" textLength="153" lengthAdjust="spacingAndGlyphs">Backend systems</text>
+      <g class="cover"><use href="#mask"/></g>
+    </g>
+    <g class="line" style="--delay:4s;--letters:17;--width:173px">
+      <text y="25" textLength="173" lengthAdjust="spacingAndGlyphs">AI infrastructure</text>
+      <g class="cover"><use href="#mask"/></g>
+    </g>
+    <g class="line" style="--delay:8s;--letters:9;--width:92px">
+      <text y="25" textLength="92" lengthAdjust="spacingAndGlyphs">AI agents</text>
+      <g class="cover"><use href="#mask"/></g>
+    </g>
+    <g class="line" style="--delay:12s;--letters:11;--width:112px">
+      <text y="25" textLength="112" lengthAdjust="spacingAndGlyphs">Open source</text>
+      <g class="cover"><use href="#mask"/></g>
+    </g>
+  </g>
+</svg>
