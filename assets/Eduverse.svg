@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="100" viewBox="0 0 760 100">
+<rect width="760" height="100" rx="13" fill="#f4e6c9"/>
+<path d="M12 33Q28 27 49 39Q68 27 86 33V78Q69 72 49 83Q29 72 12 78Z" fill="#717951"/><path d="M17 26Q31 23 49 35Q69 23 81 26V70Q63 68 49 78Q34 68 17 70Z" fill="#fffcdf" stroke="#815e41" stroke-width="2"/><path d="M49 36V77" stroke="#996f46" stroke-width="2"/><path d="M66 10Q68 26 81 28Q68 30 66 46Q63 30 51 28Q63 26 66 10" fill="#e49a34"/><path d="M24 42l17 5m-17 5 17 5" stroke="#bc9e70" stroke-width="3"/>
+<g fill="#383628" font-family="Segoe UI, Arial, sans-serif">
+<text x="108" y="43" font-size="26" font-weight="700">Eduverse</text>
+<text x="108" y="74" font-size="21">AI tutor for asking questions about your course notes</text>
+</g>
+<path d="M704 62l24-24m-22 0h22v22" stroke="#935431" stroke-width="4" fill="none"/>
+</svg>

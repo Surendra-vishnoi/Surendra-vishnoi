@@ -1,8 +1,8 @@
 <h1 align="center">Hey, I’m Surendra Vishnoi 👋</h1>
 
 <p align="center">
-  B.Tech in Computer Science and AI at <b>IIIT Lucknow</b> · Class of 2028<br>
-  Backend systems · AI infrastructure · AI agents · Open source
+  <b>IIIT Lucknow</b> · B.Tech in Computer Science &amp; AI<br>
+  Backend systems · AI agents · Open source
 </p>
 
 <img width="100%" src="assets/dusk.svg" alt="At a UNIX workstation overlooking Lucknow at dusk, with a glass of chai and a sleeping cat on the windowsill.">
@@ -16,14 +16,16 @@
 
 <h3><img src="assets/folder.svg" width="22" align="absmiddle" alt=""> &nbsp;Projects</h3>
 
-- **[Distributed Order System](https://github.com/Surendra-vishnoi/go-distributed-order-system)** — Go backend that retries failed Kafka deliveries and filters out duplicate events.
-- **[Eduverse](https://github.com/Surendra-vishnoi/Eduverse)** — AI tutor that answers follow-up questions using your course notes.
-- **[Driver Pulse](https://github.com/Surendra-vishnoi/driver_pulse)** — Tracks trip earnings and forecasts end-of-shift pay against a daily target.
+<p>
+<a href="https://github.com/Surendra-vishnoi/go-distributed-order-system"><img src="assets/go-distributed-order-system.svg" width="100%" alt="Distributed Order System — Go backend with Kafka retries and event deduplication"></a><br>
+<a href="https://github.com/Surendra-vishnoi/Eduverse"><img src="assets/Eduverse.svg" width="100%" alt="Eduverse — AI tutor for asking questions about your course notes"></a><br>
+<a href="https://github.com/Surendra-vishnoi/driver_pulse"><img src="assets/driver_pulse.svg" width="100%" alt="Driver Pulse — Trip earnings and end-of-shift forecasts for drivers"></a>
+</p>
 
 <h3><img src="assets/stack.svg" width="22" align="absmiddle" alt=""> &nbsp;Tech stack</h3>
 
 <p align="center">
-  <img src="assets/icons/go.svg" width="36" height="36" title="Go" alt="Go">&nbsp; &nbsp;<img src="assets/icons/python.svg" width="36" height="36" title="Python" alt="Python">&nbsp; &nbsp;<img src="assets/icons/cplusplus.svg" width="36" height="36" title="C++" alt="C++">&nbsp; &nbsp;<img src="assets/icons/javascript.svg" width="36" height="36" title="JavaScript" alt="JavaScript">&nbsp; &nbsp;<img src="assets/icons/typescript.svg" width="36" height="36" title="TypeScript" alt="TypeScript">&nbsp; &nbsp;<img src="assets/icons/fastapi.svg" width="36" height="36" title="FastAPI" alt="FastAPI">&nbsp; &nbsp;<img src="assets/icons/nodejs.svg" width="36" height="36" title="Node.js" alt="Node.js">&nbsp; &nbsp;<img src="assets/icons/react.svg" width="36" height="36" title="React" alt="React">&nbsp; &nbsp;<img src="assets/icons/postgresql.svg" width="36" height="36" title="PostgreSQL" alt="PostgreSQL">&nbsp; &nbsp;<img src="assets/icons/redis.svg" width="36" height="36" title="Redis" alt="Redis">&nbsp; &nbsp;<img src="assets/icons/docker.svg" width="36" height="36" title="Docker" alt="Docker">&nbsp; &nbsp;<img src="assets/icons/git.svg" width="36" height="36" title="Git" alt="Git">
+  <img src="assets/icons/go.svg" width="32" height="32" title="Go" alt="Go"> &nbsp; <img src="assets/icons/python.svg" width="32" height="32" title="Python" alt="Python"> &nbsp; <img src="assets/icons/cplusplus.svg" width="32" height="32" title="C++" alt="C++"> &nbsp; <img src="assets/icons/javascript.svg" width="32" height="32" title="JavaScript" alt="JavaScript"> &nbsp; <img src="assets/icons/typescript.svg" width="32" height="32" title="TypeScript" alt="TypeScript"> &nbsp; <img src="assets/icons/fastapi.svg" width="32" height="32" title="FastAPI" alt="FastAPI"> &nbsp; <img src="assets/icons/nodejs.svg" width="32" height="32" title="Node.js" alt="Node.js"> &nbsp; <img src="assets/icons/react.svg" width="32" height="32" title="React" alt="React"> &nbsp; <img src="assets/icons/postgresql.svg" width="32" height="32" title="PostgreSQL" alt="PostgreSQL"> &nbsp; <img src="assets/icons/redis.svg" width="32" height="32" title="Redis" alt="Redis"> &nbsp; <img src="assets/icons/docker.svg" width="32" height="32" title="Docker" alt="Docker"> &nbsp; <img src="assets/icons/git.svg" width="32" height="32" title="Git" alt="Git">
 </p>
 
 <h3><img src="assets/terminal.svg" width="22" align="absmiddle" alt=""> &nbsp;Recent pushes</h3>

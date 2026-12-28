@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="100" viewBox="0 0 760 100">
+<rect width="760" height="100" rx="13" fill="#515a3d"/>
+<circle cx="51" cy="41" r="26" fill="#e6aa55"/><path d="M10 62h80M17 70h66" stroke="#b5ae75" stroke-width="3"/><path d="M15 66l6-14 12-16h34l11 16 6 5v17H15Z" fill="#fff0bf"/><path d="M29 51l8-11h25l8 11Z" fill="#393d32"/><path d="M16 60h14m40 0h13" stroke="#c76a42" stroke-width="6"/><path d="M24 73v9m52-9v9" stroke="#282a22" stroke-width="12"/><rect x="38" y="59" width="24" height="7" fill="#393d32"/>
+<g fill="#fff7de" font-family="Segoe UI, Arial, sans-serif">
+<text x="108" y="43" font-size="26" font-weight="700">Driver Pulse</text>
+<text x="108" y="74" font-size="21">Trip earnings and end-of-shift forecasts for drivers</text>
+</g>
+<path d="M704 62l24-24m-22 0h22v22" stroke="#ffce87" stroke-width="4" fill="none"/>
+</svg>

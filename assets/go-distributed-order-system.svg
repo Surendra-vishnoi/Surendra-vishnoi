@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="100" viewBox="0 0 760 100">
+<rect width="760" height="100" rx="13" fill="#30352b"/>
+<path d="M17 33l32-16 32 16v36L49 86 17 69Z" fill="#cd884f"/><path d="M17 33l32-16 32 16-32 16Z" fill="#ffda92"/><path d="M49 49l32-16v36L49 86Z" fill="#89583a"/><path d="M32 25l32 16v16" stroke="#fff2c7" stroke-width="8" fill="none"/><path d="M24 53l13 7" stroke="#fff2c7" stroke-width="5"/>
+<g fill="#fff4d8" font-family="Segoe UI, Arial, sans-serif">
+<text x="108" y="43" font-size="26" font-weight="700">Distributed Order System</text>
+<text x="108" y="74" font-size="21">Go backend with Kafka retries and event deduplication</text>
+</g>
+<path d="M704 62l24-24m-22 0h22v22" stroke="#efb868" stroke-width="4" fill="none"/>
+</svg>
